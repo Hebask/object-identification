@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Outputs
+runs/
+models/yolov8/*.pt
+
+# Data (keep sample/ tracked, ignore large datasets)
+data/raw/
+data/dataset/
